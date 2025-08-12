@@ -118,3 +118,22 @@ st.markdown("""
 - **Interactive**: Users can expand each agent’s panel to see insights.  
 - **Mimics real AI orchestration** in production ELT systems.  
 """)
+
+
+# -----------------------
+# EXPLANATION FOR END USERS
+# -----------------------
+st.markdown("---")
+st.subheader("🤖 How These 4 Agentic AI Agents Work (Like Humans)")
+
+st.markdown("""
+This web app uses **4 human-like AI agents** that think, act, and collaborate in ways similar to people working together in a team:
+
+1. **Data Collection Agent** 🕵️ – Like a researcher gathering fresh reports, it scans and fetches the latest data from trusted sources.
+2. **Data Cleaning Agent** 🧹 – Similar to an assistant who double-checks numbers, it spots mistakes or missing data and fixes them before analysis.
+3. **Trend Analysis Agent** 📊 – Like a market analyst, it studies the cleaned data to find important patterns and signals.
+4. **Insights Agent** 🗣 – Just like a consultant explaining findings, it summarizes the trends in simple, clear language for decision-making.
+
+**Similarity to Humans:**  
+Each agent has its own "role" and "expertise" just like team members in an office. They work together, pass tasks between each other, and combine their results to give you accurate and useful insights.
+""")
